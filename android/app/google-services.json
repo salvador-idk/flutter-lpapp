@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753960766248",
+    "project_id": "lpaap-cc88c",
+    "storage_bucket": "lpaap-cc88c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753960766248:android:011d3a840c67f644c25e1d",
+        "android_client_info": {
+          "package_name": "com.example.mi_lpaap_hibrida"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhZ6oOm4ufFlxGPzX6ERKQOWXc70q9Uiw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
